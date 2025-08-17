@@ -1,12 +1,11 @@
 import React from "react"
+import DictionaryApp from "./DictionaryApp"
 
 function App() {
 
   return (
     <>
-      <h1>
-        Dictionary App
-     </h1>
+      <DictionaryApp/>
     </>
   )
 }
